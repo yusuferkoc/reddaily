@@ -1,0 +1,134 @@
+# Reddit Günlük Özet Sistemi - Yapılandırma
+# Bookmark analizindeki tüm ilgi alanlarını ve Mobil Uygulama geliştirmeyi kapsar
+
+# Her kategori/konu için seçilecek toplam post sayısı (farklı sub'lardan en iyi 5 post)
+posts_per_category: 5
+
+# Aday havuzu için subreddit başına çekilecek post sayısı
+posts_per_subreddit: 3
+
+# RSS istekleri arası bekleme süresi (saniye) - rate limit koruması
+request_delay: 3
+
+# Raporların kaydedileceği klasör
+digest_output_dir: "digests"
+
+# Rapor dili
+report_language: "tr"
+
+# Obsidian vault yolu — kendi vault yolunla değiştirebilirsin
+obsidian_vault_path: ""
+
+# Web dashboard oluşturulsun mu?
+web_dashboard: true
+
+# Gemini API Key (Ortam değişkeninden veya .env'den otomatik okunur)
+gemini_api_key: ""
+
+# 📚 Kategoriler ve Subredditler
+categories:
+  - name: "🤖 Claude Code & AI Araçları"
+    description: "AI kodlama asistanları, Claude Code, AI agent'lar, prompt mühendisliği"
+    subreddits:
+      - name: "ClaudeAI"
+        description: "Anthropic Claude topluluğu ve rehberler"
+      - name: "CursorAI"
+        description: "Cursor AI editör ve vibe coding"
+      - name: "ChatGPTCoding"
+        description: "AI destekli programlama ve çözümler"
+      - name: "AI_Agents"
+        description: "Otonom AI agent'lar ve otomasyon"
+
+  - name: "📲 Mobil Uygulama & App Business"
+    description: "iOS, React Native, Flutter, ASO ve mobil uygulama gelir modelleri"
+    subreddits:
+      - name: "reactnative"
+        description: "React Native ve Expo ile mobil geliştirme"
+      - name: "iOSProgramming"
+        description: "Swift, SwiftUI ve App Store yayınlama süreçleri"
+      - name: "FlutterDev"
+        description: "Flutter ile cross-platform mobil geliştirme"
+      - name: "AppBusiness"
+        description: "ASO, mobil monetizasyon ve uygulama pazarlaması"
+
+  - name: "💡 Micro-SaaS & Indie Hacking"
+    description: "Solo founder, bootstrapping, küçük ölçekli SaaS ve dijital ürünler"
+    subreddits:
+      - name: "SaaS"
+        description: "SaaS kurucuları, MRR büyüme ve pazarlama"
+      - name: "SideProject"
+        description: "Yan projeler, MVP doğrulama ve lansmanlar"
+      - name: "indiehackers"
+        description: "Bağımsız geliştiriciler ve bootstrapping"
+
+  - name: "🛠️ Vibe Coding & Web Stack"
+    description: "AI destekli web geliştirme, no-code/low-code, modern web mimarisi"
+    subreddits:
+      - name: "webdev"
+        description: "Web geliştirme ve modern araçlar"
+      - name: "nextjs"
+        description: "Next.js, React ve full-stack AI uygulamaları"
+      - name: "Supabase"
+        description: "Supabase BaaS ve veritabanı mimarisi"
+
+  - name: "🛒 E-Ticaret & Ürün Araştırma"
+    description: "Shopify, dropshipping, ürün araştırma, TikTok Shop"
+    subreddits:
+      - name: "shopify"
+        description: "Shopify mağaza sahipleri ve optimizasyon"
+      - name: "ecommerce"
+        description: "Genel e-ticaret operasyonları ve ölçekleme"
+      - name: "TikTokShop"
+        description: "TikTok Shop satıcı stratejileri ve viral ürünler"
+
+  - name: "📱 Sosyal Medya & Pazarlama"
+    description: "İçerik üretimi, kitle büyütme, sosyal medya ve büyüme taktikleri"
+    subreddits:
+      - name: "SocialMediaMarketing"
+        description: "Sosyal medya pazarlama ve içerik kurguları"
+      - name: "GrowthHacking"
+        description: "Growth hacking ve dönüşüm hunileri"
+      - name: "Tiktokhelp"
+        description: "TikTok algoritması ve hesap büyütme"
+
+  - name: "📈 Trading & Finans"
+    description: "Kripto, teknik analiz (ICT), opsiyonlar ve tahmin piyasaları"
+    subreddits:
+      - name: "CryptoCurrency"
+        description: "Kripto para piyasaları ve altcoin analizleri"
+      - name: "Daytrading"
+        description: "Gün içi trading, teknik analiz ve stratejiler"
+      - name: "options"
+        description: "Opsiyon stratejileri ve risk yönetimi"
+
+  - name: "📜 Tarih, Politika & Din"
+    description: "Derin tarihsel analizler, jeopolitik gelişmeler ve felsefe"
+    subreddits:
+      - name: "AskHistorians"
+        description: "Akademik ve derinlemesine tarih tartışmaları"
+      - name: "Geopolitics"
+        description: "Küresel siyaset ve strateji analizleri"
+      - name: "history"
+        description: "Genel dünya tarihi ve olaylar"
+      - name: "philosophy"
+        description: "Felsefi tartışmalar ve düşünce tarihi"
+
+  - name: "🎬 Film, Sanat & Kültür"
+    description: "Sinema analizi, film teorisi, sanat ve görsel kültür"
+    subreddits:
+      - name: "TrueFilm"
+        description: "Derinlemesine sinema analizi ve eleştiri"
+      - name: "movies"
+        description: "Popüler film tartışmaları ve sinema dünyası"
+      - name: "Art"
+        description: "Görsel sanatlar ve tasarım tartışmaları"
+
+  - name: "🧠 Obsidian & İkinci Beyin"
+    description: "Not alma, kişisel bilgi yönetimi (PKM), zettelkasten ve verimlilik"
+    subreddits:
+      - name: "ObsidianMD"
+        description: "Obsidian not sistemi, pluginler ve iş akışları"
+      - name: "PKMS"
+        description: "Kişisel bilgi yönetim sistemleri"
+      - name: "productivity"
+        description: "Üretkenlik sistemleri ve zaman yönetimi"
